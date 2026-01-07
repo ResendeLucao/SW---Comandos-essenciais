@@ -1,0 +1,64 @@
+🔧 Comandos Essenciais – Troubleshooting em Switch Aruba Gerenciável
+🔹 Consulta e Verificação
+
+show running-config
+→ Exibe a configuração ativa do switch.
+
+show configuration
+→ Mostra a configuração completa salva no equipamento.
+
+show ip interface brief
+→ Apresenta um resumo do status e endereçamento das interfaces.
+
+show interfaces status
+→ Exibe o estado físico das portas (link, velocidade e duplex).
+
+show interfaces counters
+→ Mostra estatísticas e erros de interface.
+
+show vlan
+→ Lista VLANs configuradas no switch.
+
+show vlan ports all
+→ Exibe as portas associadas a cada VLAN.
+
+show mac-address-table
+→ Mostra a tabela MAC aprendida pelo switch.
+
+show spanning-tree
+→ Exibe o estado do STP e das portas.
+
+show lldp neighbors
+→ Lista dispositivos vizinhos via LLDP.
+
+show logging
+→ Exibe logs do sistema para análise de eventos.
+
+show arp
+→ Mostra a tabela ARP do switch.
+
+🔹 Interfaces e Ajustes Rápidos
+
+interface 1/1/1
+→ Acessa o modo de configuração de uma porta específica.
+
+shutdown
+→ Desativa administrativamente a interface selecionada.
+
+no shutdown
+→ Reativa a interface desativada.
+
+vlan access 10
+→ Associa a porta a uma VLAN em modo access.
+
+vlan trunk allowed all
+→ Permite todas as VLANs em uma porta trunk.
+
+vlan trunk allowed 10,20
+→ Permite apenas VLANs específicas em uma porta trunk.
+
+clear mac-address-table
+→ Limpa a tabela MAC para reaprendizado.
+
+write memory
+→ Salva a configuração atual do switch.
